@@ -1,6 +1,6 @@
 ## Creating a new index
 
-1. In the [Mindbreeze admin](https://search.jh.edu:8443/), go to the Configuration tab, then click Indices.
+1. In the Mindbreeze admin, go to the Configuration tab, then click Indices.
 2. In the Indicies tab, click the add button (plus sign with green asterisk)
 3. Check “Advanced settings”
 4. Setup
